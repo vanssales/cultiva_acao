@@ -1,0 +1,37 @@
+/* Componentes: botões, chips, cards, FAQ, faixa de compra, tabela e preço */
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:14px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--accent)}
+.btn:hover{filter:brightness(1.07)}
+.btn.alt{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn:focus-visible,summary:focus-visible,.chip:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.status{display:inline-block;background:var(--leaf);padding:6px 14px;border-radius:999px;font-size:.92rem;margin-bottom:20px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font:inherit;cursor:pointer;background:var(--surface);color:var(--ink);border:2px solid var(--line);padding:9px 16px;border-radius:999px}
+.chip[aria-pressed="true"]{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.chip.panc{border-color:var(--panc)}
+.chip.panc[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;min-height:190px}
+.tag{display:inline-block;background:var(--panc-bg);color:var(--panc);padding:3px 12px;border-radius:999px;font-size:.88rem;margin-bottom:10px}
+.meta{color:var(--muted);font-size:.95rem;margin:0}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:10px 0 0}
+.todo{color:var(--panc);font-weight:700}
+.shopbar{display:block;background:var(--brand);color:var(--brand-ink);text-align:center;font-weight:700;text-decoration:none;padding:12px 16px}
+.price{color:var(--brand)}
+.tbl{width:100%;border-collapse:collapse}
+.tbl td{padding:8px 0;border-bottom:1px solid var(--line)}
+.tbl td:last-child{text-align:right;white-space:nowrap}
+.price{font-family:Georgia,"Times New Roman",serif;font-size:1.8rem;font-weight:700;margin:14px 0 4px}
+button.btn{font:inherit;cursor:pointer;margin-top:22px}
+@media (prefers-reduced-motion:no-preference){.card{transition:border-color .2s}}
+.hero-grid{display:grid;gap:24px;align-items:center}
+.guide-badge{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.hero-art,.ong-photo,.detail-media img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:var(--surface)}
+.hero-art{max-width:20vw;justify-self:end}
+.guide-label{display:block;font-size:.8rem;font-weight:700;letter-spacing:.12em;color:var(--brand);text-align:center}
+.ong-photo{max-width:38vw;justify-self:end}
+.detail-media{margin-bottom:12px}
+.detail-media img{max-width:100%;max-height:220px;object-fit:cover}
+.about-grid{display:grid;gap:20px;align-items:center}
+@media(min-width:760px){.hero-grid,.about-grid{grid-template-columns:1.2fr .8fr}}
+@media(max-width:759px){.hero-art,.ong-photo{max-width:100%;width:100%}.hero-art{max-width:48vw}}

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#235D3A">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Cozinha da Horta: guia digital para cozinhar com as ervas, as folhas e as PANCs cultivadas na horta da ONG Cultiva Ação, em São Carlos.">
+<title>Cozinha da Horta – guia digital da Cultiva Ação</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/form.css">
+</head>
+<body>
+
+<a class="shopbar" href="https://vanessauab.pythonanywhere.com/" target="_blank" rel="noopener">🛒 Compre ervas, folhas e PANCs frescas no site da horta: vanessauab.pythonanywhere.com →</a>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="status">Guia gratuito em desenvolvimento · entre na lista</span>
+      <h1>Cozinha da Horta</h1>
+      <p class="lead">Um guia digital para cozinhar com as ervas, as folhas e as PANCs cultivadas na horta da ONG Cultiva Ação, em São Carlos.</p>
+      <p>Escolha, conserve e prepare 10 itens frescos, inclusive ora-pro-nóbis e peixinho-da-horta, com explicações curtas e receitas para o dia a dia.</p>
+      <p><strong>Gratuito.</strong> Você recebe o guia por e-mail ou WhatsApp quando ele estiver pronto.</p>
+      <p class="meta">Divulgado no <a style="color:var(--brand);font-weight:700" href="../instagram/">perfil da horta no Instagram (simulado)</a>.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://vanessauab.pythonanywhere.com/" target="_blank" rel="noopener">🛒 Comprar no site</a>
+        <a class="btn alt" href="#lista">Quero receber o guia grátis</a>
+        <a class="btn alt" href="#plantas">Ver o que tem no guia</a>
+        <a class="btn alt" href="../instagram/">📷 Seguir no Instagram (simulado)</a>
+      </div>
+    </div>
+    <div class="guide-badge">
+      <img class="hero-art" src="imgs/guia_plantas.png" alt="Ícone do guia Cozinha da Horta">
+      <span class="guide-label">GUIA</span>
+    </div>
+  </div>
+</header>
+
+<section id="plantas">
+  <div class="wrap">
+    <h2>Dez itens da horta, um por um</h2>
+    <p>Toque em um item para ver para que ele serve na cozinha. Os dois em roxo são PANCs, plantas comestíveis que a maioria das pessoas ainda não tem no prato.</p>
+    <div class="picker">
+      <div class="chips" id="chips" role="group" aria-label="Itens do guia"></div>
+      <div class="card" id="detail" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>O que o guia traz</h2>
+    <div class="grid">
+      <div class="card"><h3>Ficha de cada item</h3><p class="meta">Como escolher, guardar e usar cada erva ou folha da horta.</p></div>
+      <div class="card"><h3>Receitas simples</h3><p class="meta">Preparos para o dia a dia, sem ingrediente difícil de achar.</p></div>
+      <div class="card"><h3>Primeira vez com PANC</h3><p class="meta">Um começo tranquilo para ora-pro-nóbis e peixinho-da-horta.</p></div>
+      <div class="card"><h3>Como reservar na horta</h3><p class="meta">O passo a passo para reservar os itens e retirar aos sábados, das 8h às 12h.</p></div>
+    </div>
+    <p class="meta" style="margin-top:18px">Formato previsto: e-book em PDF. Conteúdo e receitas serão revisados pela equipe antes do lançamento.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Para quem é</h2>
+    <p>Para quem quer variar o prato sem perder tempo: pessoas que já compram verduras e ervas, quem tem curiosidade sobre PANCs e quem gosta de apoiar iniciativas da própria cidade.</p>
+    <p>Você não precisa saber cozinhar bem nem conhecer PANCs. O guia começa pelo básico.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>A horta por trás do guia</h2>
+    <div class="about-grid">
+      <div>
+        <p>A Cultiva Ação é uma horta comunitária de uma organização não governamental de São Carlos que atende crianças e adolescentes de 7 a 17 anos. Parte da produção vai para os participantes, e o excedente é comercializado para gerar recursos para a manutenção da horta e das atividades da ONG.</p>
+        <p>Quem quiser cozinhar com os itens frescos também pode reservá-los na horta, com retirada presencial aos sábados, das 8h às 12h. <a style="color:var(--brand);font-weight:700" href="https://vanessauab.pythonanywhere.com/" target="_blank" rel="noopener">Ver o catálogo e reservar no site</a></p>
+      </div>
+      <img class="ong-photo" src="imgs/foto_ong.jpg" alt="Foto da horta da ONG Cultiva Ação">
+    </div>
+  </div>
+</section>
+
+<section id="cesta">
+  <div class="wrap">
+    <h2>Cesta opcional: Horta Completa</h2>
+    <p>Quem quiser cozinhar com os itens frescos pode reservar uma cesta com um de cada item do catálogo, para retirar na horta aos sábados, das 8h às 12h.</p>
+    <div class="card" style="max-width:600px">
+      <table class="tbl">
+        <tr><td>Cebolinha <span class="meta">200 g</span></td><td>R$ 4,50</td></tr>
+        <tr><td>Salsinha <span class="meta">200 g</span></td><td>R$ 4,50</td></tr>
+        <tr><td>Manjericão <span class="meta">150 g</span></td><td>R$ 6,00</td></tr>
+        <tr><td>Hortelã <span class="meta">200 g</span></td><td>R$ 5,50</td></tr>
+        <tr><td>Alface <span class="meta">1 unidade</span></td><td>R$ 5,00</td></tr>
+        <tr><td>Rúcula <span class="meta">250 g</span></td><td>R$ 5,50</td></tr>
+        <tr><td>Couve <span class="meta">300 g</span></td><td>R$ 6,00</td></tr>
+        <tr><td>Espinafre <span class="meta">250 g</span></td><td>R$ 6,50</td></tr>
+        <tr><td>Ora-pro-nóbis <span class="tag" style="margin:0 0 0 6px">PANC</span> <span class="meta">200 g</span></td><td>R$ 8,00</td></tr>
+        <tr><td>Peixinho-da-horta <span class="tag" style="margin:0 0 0 6px">PANC</span> <span class="meta">200 g</span></td><td>R$ 8,50</td></tr>
+      </table>
+      <p class="price">R$ 60,00</p>
+      <p class="meta">Soma dos preços do catálogo. A cesta é opcional e não é necessária para receber o guia, que é gratuito. Os itens dependem da colheita da semana, e a ONG confirma a disponibilidade antes de fechar o pedido.</p>
+    </div>
+    <p style="margin-top:16px">Para reservar, marque a opção da cesta no formulário abaixo. O pagamento é por Pix, combinado pelo WhatsApp da ONG.</p>
+    <p><a class="btn alt" href="https://vanessauab.pythonanywhere.com/" target="_blank" rel="noopener">Ver o catálogo e reservar no site</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Quanto custa?</summary><p>O guia é <strong>gratuito</strong>. Só a cesta opcional é paga, por Pix: é só falar com a ONG pelo WhatsApp, (16) 99740-9202, e a equipe envia a chave Pix. A cesta opcional Horta Completa custa R$ 60,00, a soma dos preços do catálogo.</p></details>
+    <details><summary>Como recebo o guia?</summary><p>O guia é digital, em PDF. Quem entrar na lista recebe o arquivo, sem custo, assim que o guia estiver pronto. A ONG envia pelo e-mail ou WhatsApp informado.</p></details>
+    <details><summary>Onde reservo os itens frescos?</summary><p>No site de compra da horta, <a style="color:var(--brand);font-weight:700" href="https://vanessauab.pythonanywhere.com/" target="_blank" rel="noopener">vanessauab.pythonanywhere.com</a>, onde ficam o catálogo e a reserva. A retirada é na horta, aos sábados, das 8h às 12h.</p></details>
+    <details><summary>Vocês entregam as plantas em casa?</summary><p>Não. Os itens frescos são reservados e retirados na horta, aos sábados, das 8h às 12h.</p></details>
+    <details><summary>O guia faz promessas de saúde?</summary><p>Não. Ele explica como escolher, guardar e preparar os itens, sem prometer efeitos no corpo.</p></details>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 id="lista">Entre na lista do guia</h2>
+    <p>Leva cerca de um minuto. Só nome, e-mail e o aceite são obrigatórios. As outras respostas ajudam a escolher as receitas do guia. O guia é gratuito.</p>
+    <form class="form" id="lista-form">
+      <label class="f" for="nome">Nome</label>
+      <input id="nome" name="nome" type="text" required autocomplete="name">
+      <label class="f" for="email">E-mail</label>
+      <input id="email" name="email" type="email" required autocomplete="email">
+      <label class="f" for="whatsapp">WhatsApp (opcional)</label>
+      <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel">
+      <fieldset><legend>Como você se alimenta? (opcional)</legend>
+        <label class="opt"><input type="radio" name="dieta" value="Onívoro(a)"> Onívoro(a): como de tudo</label>
+        <label class="opt"><input type="radio" name="dieta" value="Vegetariano(a)"> Vegetariano(a)</label>
+        <label class="opt"><input type="radio" name="dieta" value="Vegano(a)"> Vegano(a)</label>
+      </fieldset>
+      <label class="f" for="idade">Faixa etária (opcional)</label>
+      <select id="idade" name="idade"><option value="">Prefiro não informar</option><option>18 a 24</option><option>25 a 34</option><option>35 a 44</option><option>45 a 59</option><option>60 ou mais</option></select>
+      <label class="f" for="perfil">O que descreve melhor você? (opcional)</label>
+      <select id="perfil" name="perfil"><option value="">Prefiro não informar</option><option>Estudante</option><option>Trabalho em escritório ou home office</option><option>Trabalho com alimentação (cozinha, nutrição)</option><option>Cuido da casa e da família</option><option>Aposentado(a)</option><option>Outro</option></select>
+      <fieldset><legend>Você já conhece PANCs? (opcional)</legend>
+        <label class="opt"><input type="radio" name="pancs" value="Nunca ouvi falar"> Nunca ouvi falar</label>
+        <label class="opt"><input type="radio" name="pancs" value="Já ouvi, mas nunca provei"> Já ouvi falar, mas nunca provei</label>
+        <label class="opt"><input type="radio" name="pancs" value="Já provei"> Já provei</label>
+        <label class="opt"><input type="radio" name="pancs" value="Uso com frequência"> Uso com frequência</label>
+      </fieldset>
+      <fieldset><legend>Quais itens você mais quer aprender a usar? Escolha até 3 (opcional)</legend>
+        <div id="itens"></div><p class="fmsg" id="itens-msg" aria-live="polite"></p>
+      </fieldset>
+      
+      <label class="opt" style="margin-top:20px"><input type="checkbox" name="cesta"> <span>Quero também reservar a cesta Horta Completa (R$ 60,00), para retirar na horta. A ONG confirma a disponibilidade.</span></label>
+      <label class="opt" style="margin-top:20px"><input type="checkbox" name="aceite" required> <span>Tenho 18 anos ou mais e aceito receber aviso sobre o guia por e-mail ou WhatsApp. Meus dados serão usados só para isso.</span></label>
+      <button class="btn" type="submit">Entrar na lista</button>
+    </form>
+    <div class="form" id="lista-out" hidden aria-live="polite"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Cultiva Ação</strong> · São Carlos, SP</p>
+    <p>Endereço da horta: Ruas das Hortaliças, 1234 – Jardim Verde, CEP 13560-123, São Carlos, SP</p><p><a style="color:var(--brand);font-weight:700" href="../instagram/">Ver o perfil no Instagram (simulado)</a></p><p>Site de compra: <a style="color:var(--brand);font-weight:700" href="https://vanessauab.pythonanywhere.com/" target="_blank" rel="noopener">vanessauab.pythonanywhere.com</a></p><p>WhatsApp: <a style="color:var(--brand);font-weight:700" href="https://wa.me/5516997409202" target="_blank" rel="noopener">(16) 99740-9202</a> · Instagram: @cultivacaosaocarlos.hortaficticia</p>
+  </div>
+</footer>
+
+<script src="js/config.js" defer></script>
+<script src="js/data/plants.js" defer></script>
+<script src="js/picker.js" defer></script>
+<script src="js/storage.js" defer></script>
+<script src="js/form.js" defer></script>
+</body>
+</html>
+

@@ -1,0 +1,12 @@
+/* Layout: contêiner, seções, hero, faixas, grades e rodapé */
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.hero{padding:64px 0 48px;border-bottom:1px solid var(--line)}
+.hero p.lead{font-size:1.2rem;color:var(--muted)}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.picker{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:760px){.picker{grid-template-columns:1.1fr .9fr;align-items:start}}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.grid .card{min-height:0;padding:20px}
+.band{background:var(--leaf)}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:.95rem}

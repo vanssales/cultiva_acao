@@ -1,0 +1,10 @@
+/* Tokens de design: cores e modo escuro (paleta Frescor Urbano & PANCs) */
+:root{
+  --bg:#F4F5F0; --surface:#FFFFFF; --ink:#1C2421; --muted:#4A5651;
+  --brand:#235D3A; --brand-ink:#FFFFFF; --accent:#D9822B; --accent-ink:#1C2421; --leaf:#E1E9DD; --panc:#8A4B08; --panc-bg:#FBEBD6; --line:#CBD3C8;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#1C2421;--surface:#252F2B;--ink:#F4F5F0;--muted:#B3BDB5;--brand:#6FBF8E;--brand-ink:#1C2421;--accent:#E8A04F;--accent-ink:#1C2421;--leaf:#2A3B32;--panc:#F0B873;--panc-bg:#3A2E1E;--line:#3A4A42;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#1C2421;--surface:#252F2B;--ink:#F4F5F0;--muted:#B3BDB5;--brand:#6FBF8E;--brand-ink:#1C2421;--accent:#E8A04F;--accent-ink:#1C2421;--leaf:#2A3B32;--panc:#F0B873;--panc-bg:#3A2E1E;--line:#3A4A42;color-scheme:dark}

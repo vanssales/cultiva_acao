@@ -1,0 +1,8 @@
+/* Base: reset, corpo e tipografia */
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em;font-weight:700}
+h1{font-size:clamp(2.2rem,7vw,3.8rem)}
+h2{font-size:clamp(1.55rem,4.5vw,2.2rem)}
+p{margin:0 0 1em;max-width:62ch}

@@ -1,0 +1,12 @@
+/* Formulário da lista de interesse */
+.form{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;max-width:640px}
+.form[hidden]{display:none}
+label.f{display:block;font-weight:700;margin:18px 0 6px}
+.form input[type=text],.form input[type=email],.form input[type=tel],.form select{width:100%;font:inherit;padding:12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.form input:focus-visible,.form select:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+fieldset{border:0;padding:0;margin:18px 0 0}
+legend{font-weight:700;padding:0;margin-bottom:6px}
+.opt{display:flex;gap:10px;align-items:flex-start;margin:6px 0;font-weight:400}
+.opt input{margin-top:6px;accent-color:var(--brand)}
+.form input:focus-visible,.form select:focus-visible{border-color:var(--accent)}
+.fmsg{color:var(--panc);font-weight:700;margin:4px 0 0}
